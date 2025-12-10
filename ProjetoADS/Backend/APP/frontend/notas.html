@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gestão Escolar - Notas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Notas</h1>
+    <nav class="nav-links">
+      <a href="index.html">Alunos</a>
+      <a href="materias.html">Matérias</a>
+      <a href="turmas.html">Turmas</a>
+      <a href="notas.html" class="active">Notas</a>
+    </nav>
+  </header>
+  <main>
+    <section class="form-section">
+      <h2 id="form-title">Adicionar Nota</h2>
+      <form id="nota-form">
+        <input type="hidden" id="nota-id" />
+        <label>Aluno ID
+          <input type="number" id="aluno_id" required />
+        </label>
+        <label>Matéria ID
+          <input type="number" id="materia_id" required />
+        </label>
+        <label>Bimestre
+          <input type="number" id="bimestre" min="1" max="4" required />
+        </label>
+        <label>Nota
+          <input type="number" id="nota" step="0.01" min="0" max="10" required />
+        </label>
+        <div class="form-actions">
+          <button type="submit" id="save-btn">Salvar</button>
+          <button type="button" id="cancel-btn" class="secondary">Cancelar</button>
+        </div>
+      </form>
+      <div id="message" class="message"></div>
+    </section>
+
+    <section class="table-section">
+      <div class="table-header">
+        <h2>Lista de Notas</h2>
+        <div class="controls">
+          <input id="search" placeholder="Buscar por aluno ou matéria..." aria-label="Buscar notas" />
+        </div>
+      </div>
+      <div id="loading" class="loading hidden" aria-hidden="true">Carregando...</div>
+      <div class="table-wrap">
+        <table id="notas-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Aluno ID</th>
+              <th>Matéria ID</th>
+              <th>Bimestre</th>
+              <th>Nota</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="notas.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+* { box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+body { margin: 0; padding: 0; background: #f5f7fb; color: #222; }
+header { background: #2f6fed; color: white; padding: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+header h1 { margin: 0; }
+.nav-links { display: flex; gap: 16px; }
+.nav-links a { color: white; text-decoration: none; padding: 6px 12px; border-radius: 4px; transition: background 0.2s; }
+.nav-links a:hover { background: rgba(0, 0, 0, 0.15); }
+.nav-links a.active { background: rgba(0, 0, 0, 0.25); font-weight: 600; }
+main { display: flex; gap: 24px; padding: 20px; align-items: flex-start; }
+.form-section { width: 340px; background: #fff; padding: 18px; border-radius: 8px; box-shadow: 0 6px 18px rgba(47,111,237,0.06); }
+.table-section { flex: 1; background: #fff; padding: 18px; border-radius: 8px; box-shadow: 0 6px 18px rgba(47,111,237,0.04); }
+label { display: block; margin-bottom: 8px; }
+input[type="text"], input[type="date"], input[type="number"] { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #d4d8df; border-radius: 4px; }
+.form-actions { display: flex; gap: 8px; margin-top: 12px; }
+button { padding: 8px 12px; border: none; border-radius: 4px; background: #2f6fed; color: white; cursor: pointer; }
+button.secondary { background: #6c757d; }
+table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+th, td { padding: 8px 6px; border-bottom: 1px solid #eee; text-align: left; }
+th { background: #f1f5fb; }
+button.edit { background: #ffc107; color: #111; margin-right: 6px; }
+button.delete { background: #dc3545; }
+.message { margin-top: 10px; min-height: 20px; }
+.message.success { color: #155724; background: #d4edda; padding: 6px; border-radius: 4px; }
+.message.error { color: #721c24; background: #f8d7da; padding: 6px; border-radius: 4px; }
+.table-wrap { overflow-x: auto; }
+.table-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.controls input { padding: 8px 10px; width: 220px; border-radius: 6px; border: 1px solid #dae1f5; }
+.loading { padding: 8px 10px; margin: 8px 0; font-weight: 600; color: #2f6fed; }
+.hidden { display: none; }
+.empty { text-align: center; color: #666; padding: 18px 0; }
+
+@media (max-width: 800px) {
+  header { flex-direction: column; gap: 12px; }
+  .nav-links { flex-direction: column; gap: 8px; }
+  main { flex-direction: column; padding: 12px; }
+  .form-section { width: 100%; }
+  .controls input { width: 100%; }
+}

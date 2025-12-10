@@ -8,6 +8,7 @@ Este projeto é o backend de um sistema de gestão escolar, fornecendo uma API R
 Backend/
 ├── APP/
 │   ├── controllers/
+<<<<<<< HEAD
 │   │   ├── alunoController.js
 │   │   ├── materiaController.js
 │   │   ├── notaController.js
@@ -40,6 +41,15 @@ Backend/
 │   └── websocket.js
 ├── sql-scripts/
 │   └── projeto_escolar.sql
+=======
+│   ├── middlewares/
+│   ├── models/
+│   ├── routes/
+│   ├── app.js
+│   ├── database.js
+│   └── sync.js
+├── Docs/
+>>>>>>> 477e0345f36f3abc8d284edb81ed9f7788cc18f3
 ├── Dockerfile
 ├── db.Dockerfile
 ├── docker-compose.yml
@@ -54,6 +64,7 @@ Backend/
 - Sequelize (ORM)
 - PostgreSQL (via Docker)
 - Docker e Docker Compose
+<<<<<<< HEAD
 - WebSocket (para comunicação em tempo real)
 - HTML5, CSS3 e JavaScript (Frontend)
 
@@ -75,6 +86,8 @@ O frontend é integrado ao backend (pasta `APP/frontend/`) e oferece:
 - **turmas.html/turmas.js**: Interface para gerenciar turmas
 - **main.js**: Script principal com funções reutilizáveis
 - **styles.css**: Estilos globais da aplicação
+=======
+>>>>>>> 477e0345f36f3abc8d284edb81ed9f7788cc18f3
 
 ## Pré-requisitos
 
@@ -92,11 +105,18 @@ O frontend é integrado ao backend (pasta `APP/frontend/`) e oferece:
    ```sh
    docker-compose up --build
    ```
+<<<<<<< HEAD
    - Backend disponível em `http://localhost:3000`
    - Frontend (interface web) disponível em `http://localhost:3000` (servido pelo Express)
 
 3. **Sincronize as tabelas do banco (se necessário):**
    Se as tabelas não forem criadas automaticamente:
+=======
+   O backend estará disponível em `http://localhost:3000`.
+
+3. **Sincronize as tabelas do banco (opcional):**
+   Se precisar criar/sincronizar as tabelas manualmente:
+>>>>>>> 477e0345f36f3abc8d284edb81ed9f7788cc18f3
    ```sh
    docker-compose exec app node APP/sync.js
    ```
@@ -139,6 +159,7 @@ O frontend é integrado ao backend (pasta `APP/frontend/`) e oferece:
   - `PUT /api/turmas/:id`
   - `DELETE /api/turmas/:id`
 
+<<<<<<< HEAD
 ## Frontend
 
 O frontend está integrado na aplicação Express e fornece uma interface web intuitiva para:
@@ -151,9 +172,14 @@ O frontend está integrado na aplicação Express e fornece uma interface web in
 
 O frontend utiliza **Fetch API** para comunicação com os endpoints do backend e atualiza a interface em tempo real.
 
+=======
+>>>>>>> 477e0345f36f3abc8d284edb81ed9f7788cc18f3
 ## Observações
 
 - O banco de dados é inicializado automaticamente via Docker Compose.
 - O arquivo `.env` pode ser usado para variáveis de ambiente, se desejar.
 - O projeto está pronto para deploy em qualquer ambiente Docker.
+<<<<<<< HEAD
 
+=======
+>>>>>>> 477e0345f36f3abc8d284edb81ed9f7788cc18f3
